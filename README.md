@@ -2,7 +2,7 @@
 
 > Lets members thank each other with /thanks and an optional reason, shows any member reputation, and lists the top members. Anti-spam: each member can thank the same person once every 24 hours, and cannot thank themselves or bots.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-thanks-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_thanks_bot.zip)
+[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-thanks-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/discord-thanks-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
