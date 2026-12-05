@@ -8,6 +8,14 @@
 **Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Reputation` `Community`
 
+## 🚀 Setup
+1. Download the project and extract it, then install Node.js 18 or newer
+2. Create a bot in the Discord Developer Portal and copy the token and Application ID
+3. Copy `.env.example` to `.env` and set DISCORD_TOKEN and CLIENT_ID, and optionally GUILD_ID
+4. Invite the bot to your server with the `bot` and `applications.commands` scopes, with permission to send messages in the channel
+5. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
+6. Use `/thanks` to thank a member, `/reputation` to view reputation and `/topthanks` for the top members
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً من Discord Developer Portal وانسخ التوكن و Application ID
